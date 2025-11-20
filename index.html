@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alcancía Digital</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&display=swap"
+    rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Licorice&family=Raleway:ital,wght@0,100..900;1,100..900&family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <h1>Simulador de Alcancía</h1>
+    </header>
+
+    <article class="intro">
+        <div class="contenedorBilletes">
+                        <h2 id="titulo">Billetes y Monedas</h2>
+                         <h5 style="font-family:Licorice; font-size: 20pt; color:rgb(46, 14, 1);">Permitidos</h5>
+                    <img id="billetes" src="/assets/images/dineros.png" alt="BilletesyMonedas">
+        </div>
+    </article>
+
+    <main class="container">
+        <section class="formulario">
+            <form id="forma">
+                <p class="instruccion2">Ingresa el monto que deseas ahorrar:</p>
+                <input type="number" id="ahorro" placeholder="Ejemplo: 1000" requiered>
+                <input id="btnAhorrar" type="button" value="Ahorrar">
+                <img src="/assets/images/ahorro.jpeg" alt="manos ahorrando" width="200">
+            </form>
+        </section>
+        <section class="formulario2">
+            <form id="forma2"></form>
+            <p class="instruccion1">Ingresa el monto que deseas retirar:</p>
+            <input id="retiro" type="number" placeholder="Ejemplo: 500" required>
+            <input id="btnRetirar" type="button" value="Retirar">
+            <img src="/assets/images/retiro.jpeg" alt="manos retirando" width="200">
+            </form>
+        </section>
+        <section class="resultado">
+            <p id="resumen"></p>
+        </section>
+        <section class="tablaA">
+            <h2>Tabla de Ahorros</h2>
+            <div id="ahorros"></div>
+        </section>
+        <section class="tablaR">
+            <h2>Tabla de Retiros</h2>
+            <div id="actividades"></div>
+        </section>
+    </main>
+
+
+    <script src="js/myScript.js"></script>
+</body>
+
+</html>
